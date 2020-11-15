@@ -27,10 +27,10 @@ This project is about examining COVID-19 related posts to examine the public res
 
 * The system accepts only authorized users
 * The system display a general homepage about stats
- * Total tweets about covid-19
- * Total tweets about covid-19 (man)
- * Total tweets about covid-19 (woman)
- * Total tweets about covid-19 (age between x-y)
+    * Total tweets about covid-19
+    * Total tweets about covid-19 (man)
+    * Total tweets about covid-19 (woman)
+    * Total tweets about covid-19 (age between x-y)
 * The system is able to query covid-19 related posts according to the criteria
 
 ## Non-Functional Requirements
