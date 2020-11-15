@@ -2,4 +2,4 @@
 | ------------- | ------------- | ------------- |
 | 1             | -                 |-              |
 | 2             | -                 |-              |
-| 3             | WikiData Research |1h             |
+| 3             | WikiData Research |30 minutes             |
