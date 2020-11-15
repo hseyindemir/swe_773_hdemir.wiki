@@ -5,11 +5,11 @@ This project is about examining COVID-19 related posts to examine the public res
 # Technical Requirements
 
 * Python environment in order to develop project
- * Python version shoul be greater than 3.5
+    * Python version shoul be greater than 3.5
 * Database platform in order to store and analyze data
- * PostgreSQL should be used and installed 
+    * PostgreSQL should be used and installed 
 * Load balancers will be used in order to manage user traffic
- * Tengine or Nginx
+    * Tengine or Nginx
 
 # Questions
 
