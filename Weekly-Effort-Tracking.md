@@ -1,1 +1,5 @@
-Welcome to the swe_773_hdemir wiki!
+| Week Number   | Issue         | Work Hours    |
+| ------------- | ------------- | ------------- |
+| 1             | -                 |-              |
+| 2             | -                 |-              |
+| 3             | WikiData Research |1h             |
