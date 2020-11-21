@@ -11,3 +11,5 @@ The purpose of this document is to provide information about techninal terms and
 * Keyword : It is a search word that consist of lowercase letters and maximum of 50 characters
 * Limit   : It is an integer value that a user can execute search request that has a limit of this number
 * Trend Words : It is a default result coming from directly twitter
+* Standart user : A user that can search and investigate stats with a limited access
+* Premium user : A user who donated a coffe for this project and can search and investigate stats with an unlimited access
