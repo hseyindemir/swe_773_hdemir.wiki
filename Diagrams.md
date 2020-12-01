@@ -7,3 +7,12 @@ The use case diagram summarizes some of the relationships between use cases, act
 
 
 ![Use Case](https://github.com/hseyindemir/swe_773_hdemir/blob/main/documents/usecase.png)
+
+
+
+# Use Case Diagram
+
+The class diagram shows static structure of classifiers in a system
+
+
+![Use Case](https://github.com/hseyindemir/swe_773_hdemir/blob/main/documents/class.png)
