@@ -10,3 +10,4 @@
 | 4             | Glosarry |25 minutes             |
 | 5             | Use and Class Diagram Drafts |75 minutes             |
 | 6             | Gantt Chart Plan |90 minutes             |
+| 6             | Djjango Project Deployment |45 minutes             |
