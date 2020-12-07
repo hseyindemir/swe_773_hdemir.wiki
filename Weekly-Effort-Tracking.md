@@ -23,18 +23,18 @@
 
 # Week 4
 |Issue         | Work Hours    | Member | Status  |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |------------- |
 |Mockups         | 60 minutes    | Hüseyin Demir | Completed  |
 |Python Django + PostgreSQL Template        | 60 minutes    | Hüseyin Demir | Completed  |
 
 
 # Week 5
 |Issue         | Work Hours    | Member | Status  |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |------------- |
 |Use and Class Diagram Drafts         | 75 minutes    | Hüseyin Demir | Completed  |
 
 # Week 6
 |Issue         | Work Hours    | Member | Status  |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |------------- |
 |Gantt Chart Plan         | 90 minutes    | Hüseyin Demir | Completed  |
 |Django Project Deployment         | 90 minutes    | Hüseyin Demir | Completed  |
