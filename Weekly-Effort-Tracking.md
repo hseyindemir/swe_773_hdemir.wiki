@@ -15,7 +15,7 @@
 
 # Week 3
 |Issue         | Work Hours    | Member | Status  |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 |WikiData Research         | 30 minutes    | Hüseyin Demir | Completed  |
 |Requirement Eliciation         | 60 minutes    | Hüseyin Demir | Completed  |
 |Requirement Eliciation - Scenarios         | 25 minutes    | Hüseyin Demir | Completed  |
