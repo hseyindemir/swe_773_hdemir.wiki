@@ -40,6 +40,10 @@ This project is about examining COVID-19 related posts to examine the public res
     * The database will use security features(PsotgreSQL security)
 * The system segments data according to the country,gender and age
 
+## Performance Requirements
+
+* The system will throw timeout in 5 seconds in case of failure in login operation
+* The system will throw a timeout in 10 seconds in case of search functions
 
 # Scenarios
 
