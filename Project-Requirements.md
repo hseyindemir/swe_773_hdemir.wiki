@@ -51,3 +51,8 @@ This project is about examining COVID-19 related posts to examine the public res
 * The user will see a general statistics page about the project
 * The user will query the data according to the criteria
 * The system will refresh the statistics every 1 hour
+
+# Limitations
+
+* The user can search maximum of 100 result in each search requests
+* The default stats always show last 7 days
