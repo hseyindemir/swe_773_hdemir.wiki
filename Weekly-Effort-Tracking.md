@@ -24,3 +24,11 @@
 | ------------- | ------------- | ------------- |------------- |
 |Gantt Chart Plan         | 90 minutes    | Hüseyin Demir | Completed  |
 |Django Project Deployment         | 90 minutes    | Hüseyin Demir | Completed  |
+
+
+# Week 7
+|Issue         | Work Hours    | Member | Status  |
+| ------------- | ------------- | ------------- |------------- |
+|Performance Requirements Improved         | 15 minutes    | Hüseyin Demir | Completed  |
+|Search Limitations Improved         | 10 minutes    | Hüseyin Demir | Completed  |
+|Reddit Integration and Backend Module Scaffoling Completed         | 60 minutes    | Hüseyin Demir | Completed  |
